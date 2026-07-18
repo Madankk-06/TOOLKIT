@@ -1,6 +1,5 @@
 <div align="center">
 
-<img src="public/logo.png" width="170"/>
 
 # ⚡ TOOLKIT AI
 
