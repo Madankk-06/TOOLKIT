@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="public/logo.png" alt="ToolKit AI Logo" width="120" height="120" />
+
 
   # ⚡ TOOLKIT AI — MULTI-TOOL UTILITY APPLICATION
 
@@ -38,52 +38,110 @@
 
 ---
 
-# 🌐 Live Demo
+---
 
-Experience **ToolKit AI** live in your browser without any installation.
+# 🌍 Experience Toolkit AI Live
 
 <div align="center">
 
-## 🚀 Launch Toolkit AI
+## 🚀 Try the Complete AI-Powered Toolkit Experience
 
-### 🌍 **Live Application**
-
-👉 **[🔗 Open ToolKit AI](https://toolkit-2026.vercel.app/)**
-
-> Replace the above URL with your deployed Vercel application.
+### **No Installation Required • Fully Responsive • Production Deployment**
 
 <br>
 
-| Environment | Status | Platform |
-|-------------|--------|----------|
-| 🚀 Production | 🟢 Online | Vercel |
-| 🔒 Authentication | ✅ Enabled | Firebase Auth |
-| 🤖 AI Features | ✅ Active | Gemini AI |
-| ☁ Database | ✅ Connected | Firestore |
+<a href="https://toolkit-2026.vercel.app/" target="_blank">
+
+<img src="https://img.shields.io/badge/🚀_Launch_ToolKit_AI-Live_Now-2563EB?style=for-the-badge&logo=vercel&logoColor=white" />
+
+</a>
+
+<br><br>
+
+<img src="https://img.shields.io/badge/Status-🟢_Online-success?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Platform-Vercel-black?style=for-the-badge&logo=vercel" />
+<img src="https://img.shields.io/badge/Version-v1.0-blue?style=for-the-badge" />
+<img src="https://img.shields.io/badge/AI-Gemini_Enabled-purple?style=for-the-badge" />
 
 </div>
 
 ---
 
-### ⚡ Quick Access
+## ✨ Explore Everything in One Platform
+
+Experience **Toolkit AI** exactly as it is deployed in production.
+
+Designed to deliver an intelligent, fast, and interactive experience powered by modern Artificial Intelligence technologies.
+
+### 🔗 Live Application
 
 ```text
-🌐 Live URL
 https://toolkit-2026.vercel.app/
 ```
 
-### 🎯 Test These Features
+---
 
-- 🤖 Meet the AI Assistant
-- 🎬 Experience the AI-powered welcome introduction
-- 🧠 Explore AI Insights
-- 🧮 Try 70+ Smart Tools
-- 🎮 Play Built-in Games
-- 🌦️ Check Real-time Weather
-- 🔐 Test Secure Authentication
-- 📱 Experience Responsive UI
+## 🎯 What You Can Explore
 
-> **💡 Best Experience:** Open on the latest version of Chrome, Edge, or Safari for full hardware API support.
+| 🚀 Feature | Description |
+|------------|-------------|
+| 🤖 AI Assistant | Interactive AI companion powered by Gemini |
+| 🧠 AI Insights | Reinforcement learning analytics and smart suggestions |
+| 🛠 70+ Smart Tools | Productivity, utility, media, health, and device tools |
+| 🎮 Games | Chess, Snake, 2048, Memory, Tic Tac Toe |
+| 🌦 Weather | Real-time weather forecasting |
+| 💱 Currency Converter | Live exchange rates |
+| 📊 Calculators | Financial, scientific, health and utility calculators |
+| 📱 Device APIs | Battery, Compass, Sensors, Network and Hardware |
+| 🎨 Beautiful UI | Glassmorphism, animations and modern responsive design |
+
+---
+
+## ⚡ Live Deployment Information
+
+<div align="center">
+
+| Environment | Status |
+|:------------|:------:|
+| 🌍 Production | 🟢 Online |
+| 🔐 Authentication | ✅ Firebase Authentication |
+| ☁ Database | ✅ Firestore |
+| 🤖 Artificial Intelligence | ✅ Gemini AI |
+| 📧 Email Service | ✅ EmailJS |
+| ⚡ Hosting | ✅ Vercel |
+| 📱 Mobile Responsive | ✅ Supported |
+| 🌙 5 types of Theme | ✅ Available |
+
+</div>
+
+---
+
+## 💡 Recommended Experience
+
+For the best experience, access Toolkit AI using the latest version of:
+
+- ✅ Google Chrome
+- ✅ Microsoft Edge
+- ✅ Safari
+- ✅ Brave
+
+> Some hardware-based features such as Battery Status, Compass, Flashlight, Motion Sensors, and Device APIs require browser permissions and compatible devices.
+
+---
+
+<div align="center">
+
+# ⭐ Ready to Explore?
+
+### Experience the future of productivity with AI-powered smart tools.
+
+<a href="https://toolkit-2026.vercel.app/">
+
+<img src="https://img.shields.io/badge/Launch_ToolKit_AI-Open_Web_App-0F172A?style=for-the-badge&logo=vercel&logoColor=white" />
+
+</a>
+
+</div>
 
 ---
 
