@@ -33,11 +33,6 @@
 ## 🌟 Overview
 
 **ToolKit AI** is a next-generation web application featuring **70+ built-in utility tools**, hardware integrations, 3D Canvas visualizers, and games. Powered by an intelligent **RAG Intent-Routing Engine**, ToolKit AI understands natural language prompts, auto-navigates to the exact tool required, pre-fills parameter fields, and supports side-by-side **Multi-Tool Workspace Split Views**.
-
----
-
----
-
 ---
 
 # 🌍 Experience Toolkit AI Live
@@ -48,7 +43,6 @@
 
 ### **No Installation Required • Fully Responsive • Production Deployment**
 
-<br>
 
 <a href="https://toolkit-2026.vercel.app/" target="_blank">
 
@@ -147,8 +141,6 @@ For the best experience, access Toolkit AI using the latest version of:
 
 ## 📸 Screenshots & Demo
 
-> [!TIP]
-> Place your high-resolution application screenshots inside the [`screenshots/`](screenshots/) directory to showcase your live UI.
 
 <div align="center">
 
